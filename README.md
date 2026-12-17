@@ -1,1 +1,7 @@
-I built dashboards to help a programme team monitor activity across centres and technology partners. This portfolio recreation uses synthetic data to demonstrate the reporting workflow. It lets users filter programme and participation counts, compare monthly and quarterly trends, and review individual centre performance. I checked that the KPI totals reconciled with the underlying tracker.
+# Siti Fadilah | Data Analyst Portfolio
+
+## Digital Safety Programme Reporting Dashboard
+
+![Dashboard preview showing programme and participant counts using synthetic data](./dashboard-preview.png)
+
+[Open the Excel workbook](./KIS_Performance_Dashboard_Synthetic.xlsx)
