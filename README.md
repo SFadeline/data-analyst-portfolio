@@ -1,6 +1,8 @@
 # Siti Fadilah | Data Analyst Portfolio
 
-## Digital Safety Programme Reporting Dashboard
+## Centre Performance Dashboard
+
+This dashboard lets users explore programme activity and participation by individual centre, with filters and 12-month trends. The portfolio version uses synthetic data.
 
 ![Dashboard preview showing programme and participant counts using synthetic data](./dashboard-preview.png)
 
