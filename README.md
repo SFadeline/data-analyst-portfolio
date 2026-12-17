@@ -1,2 +1,1 @@
-# data-analyst-portfolio
-Data analyst portfolio featuring interactive dashboards, reporting automation, and data analysis projects using Excel, Google Sheets, SQL, and Python.
+I built dashboards to help a programme team monitor activity across centres and technology partners. This portfolio recreation uses synthetic data to demonstrate the reporting workflow. It lets users filter programme and participation counts, compare monthly and quarterly trends, and review individual centre performance. I checked that the KPI totals reconciled with the underlying tracker.
